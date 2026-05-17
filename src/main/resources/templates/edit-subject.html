@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Edit Subject</title>
+</head>
+<body>
+
+<h1>Edit Subject</h1>
+
+<form action="/subject/update" method="post">
+
+    <input type="hidden" name="id" th:value="${subject.id}">
+
+    <input type="text" name="name" th:value="${subject.name}" required>
+
+    <input type="number" name="creditHours" th:value="${subject.creditHours}" required>
+
+    <button type="submit">Update</button>
+
+</form>
+
+</body>
+</html>
